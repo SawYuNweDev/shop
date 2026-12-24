@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Psychic Teacher Dr. Saw Yu Nwe — Spiritual Boutique</title>
+<meta name="claude:search" content="A dark luxury spiritual boutique website for Dr. Saw Yu Nwe with product collections, cart, checkout messages and a shop admin page. Burmese and English.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&family=Noto+Sans+Myanmar:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09090C;--card:#131118;--bur:#4A1221;--pur:#2D1638;--gold:#D4AF37;--gl:#F0D678;--iv:#F5F1E8;--ch:#B9AF9B;--line:rgba(212,175,55,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg) radial-gradient(circle at 50% -10%,rgba(74,18,33,.55),transparent 55%) no-repeat;color:var(--iv);font:14px/1.8 Inter,'Noto Sans Myanmar',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Playfair Display','Noto Sans Myanmar',serif;line-height:1.35}
+.brand{font-family:Cinzel,serif;letter-spacing:.16em;color:var(--gl)}
+.wrap{max-width:1180px;margin:auto;padding:0 16px}
+header{position:sticky;top:0;z-index:20;background:rgba(9,9,12,.94);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:8px;min-height:66px}
+.bar .brand{flex:1;font-size:15px;line-height:1.3}
+.bar small{display:block;font-size:9px;color:var(--ch);letter-spacing:.2em}
+.ib{background:var(--card);border:1px solid var(--line);color:var(--iv);border-radius:99px;min-width:38px;height:38px;padding:0 10px;cursor:pointer;font-size:14px}
+nav{display:flex;gap:18px;overflow-x:auto;padding:8px 0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:var(--ch)}
+nav a.on,nav a:hover{color:var(--gl)}
+#menu{display:none;padding-bottom:10px}
+#menu.open{display:block}
+#menu a{display:block;padding:8px 0;border-top:1px solid var(--line)}
+.hero{text-align:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(30px,7vw,58px)}
+.hero em{color:var(--gl)}
+.stars{color:var(--gold);letter-spacing:.8em;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.4}}
+.muted{color:var(--ch)}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:99px;padding:9px 20px;background:transparent;color:var(--gl);cursor:pointer;font:600 13px Inter,'Noto Sans Myanmar',sans-serif;transition:.25s}
+.btn:hover{box-shadow:0 0 18px rgba(212,175,55,.25)}
+.btn.fill{background:linear-gradient(90deg,var(--gold),var(--gl));color:#111}
+.btn.sm{padding:5px 12px;font-size:12px}
+section{padding:30px 0}
+section>h2{font-size:23px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;animation:up .5s both}
+.card:hover{transform:translateY(-4px);border-color:var(--gl)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.ph{aspect-ratio:4/5;background:linear-gradient(160deg,var(--pur),var(--bur));display:flex;align-items:center;justify-content:center;font-size:34px;color:var(--gold);cursor:pointer;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.tag{position:absolute;top:8px;left:8px;font-size:10px;background:rgba(9,9,12,.85);border-radius:99px;padding:1px 9px;color:var(--gl)}
+.pad{padding:11px;display:flex;flex-direction:column;gap:6px;flex:1}
+.price{color:var(--gl);font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);border-radius:99px;padding:4px 13px;font-size:12px;cursor:pointer;background:none;color:var(--ch)}
+.chip.on{background:var(--bur);color:var(--gl);border-color:var(--gold)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.empty{text-align:center;padding:36px 16px;border:1px dashed var(--line);border-radius:16px;color:var(--ch)}
+input,select,textarea{width:100%;background:#0d0c11;border:1px solid var(--line);border-radius:10px;color:var(--iv);padding:10px 12px;font:inherit;margin:3px 0 10px}
+input[type=checkbox]{width:auto;margin-right:6px}
+label{font-size:12px;color:var(--ch);display:block}
+dialog{margin:auto;width:min(560px,94vw);max-height:90vh;background:var(--card);color:var(--iv);border:1px solid var(--gold);border-radius:18px;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog img{max-width:100%;border-radius:12px}
+pre{white-space:pre-wrap;background:#0d0c11;padding:12px;border-radius:10px;font:12px/1.7 inherit;margin:10px 0}
+.txt{white-space:pre-line}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0;font-size:12px;color:var(--ch)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--gold);color:#111;border-radius:99px;padding:8px 18px;display:none;z-index:50;white-space:nowrap}
+#draft{background:var(--bur);text-align:center;font-size:12px;padding:5px}
+@media(max-width:480px){.wrap{padding:0 12px}.bar{gap:4px}.bar .brand{font-size:12px;letter-spacing:.08em;white-space:nowrap}.bar small{font-size:7px}.ib{min-width:33px;height:33px;padding:0 7px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="draft" hidden>Draft Preview — Customer များမြင်ရန် Admin မှ data.js ကို Publish လုပ်ပါ · <a href="#admin"><u>Admin</u></a></div>
+<header><div class="wrap">
+  <div class="bar">
+    <button class="ib" data-a="menu" aria-label="Menu">☰</button>
+    <a href="#home" class="brand">DR. SAW YU NWE<small>PSYCHIC TEACHER · BOUTIQUE</small></a>
+    <button class="ib" data-a="cur" id="curBtn">MMK</button>
+    <a class="ib row" href="#search" aria-label="Search">⌕</a>
+    <a class="ib row" href="#wishlist" aria-label="Wishlist">♡</a>
+    <button class="ib" data-a="bag" aria-label="Cart">👜 <span id="count">0</span></button>
+  </div>
+  <div id="menu"></div>
+  <nav id="nav"></nav>
+</div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">
+  <p class="brand">DR. SAW YU NWE</p>
+  <p>ဤ Website ရှိ ပစ္စည်းများနှင့် ဝန်ဆောင်မှုများသည် စိတ်တည်ငြိမ်မှု၊ အာရုံစူးစိုက်မှုနှင့် Spiritual Inspiration အတွက်ဖြစ်ပြီး ဆေးဘက်၊ စိတ်ကျန်းမာရေး၊ ဥပဒေ၊ ငွေကြေး အကြံဉာဏ်များကို အစားထိုးခြင်း မဟုတ်ပါ။ ရလဒ်ကို အာမမခံပါ။</p>
+  <p class="row" style="margin-top:10px"><a href="#account">My Account</a> · <a href="#track">Order Tracking</a> · <a href="#page/support/Privacy Policy">Privacy</a> · <a href="#admin">Admin</a></p>
+</div></footer>
+<dialog id="dlg"></dialog>
+<div id="toast"></div>
+
+<script src="data.js"></script>
+<script>
+"use strict";
+const MENUS=[
+ {id:'digital',name:'Digital Products',type:'digital',subs:['Zodiac Wallpapers','Manifestation Wallpapers','Money Attraction Wallpapers','Love Attraction Wallpapers','Protection Wallpapers','Subliminal Audios','Affirmation Audios','Guided Meditation','Spiritual E-Books','Manifestation Journals','Shadow Work Journals','Astrology Planners','Tarot Journals']},
+ {id:'crystal',name:'Crystal Collection',subs:['Crystal Bracelets','Crystal Necklaces','Crystal Rings','Crystal Pendants','Raw Crystals','Tumbled Stones','Zodiac Crystal Sets','Chakra Crystal Sets','Crystal Accessories']},
+ {id:'ritual',name:'Ritual Collection',subs:['Manifestation Candles','Intention Candles','Ritual Kits','Spiritual Bath Products','Manifestation Jars','Protection Kits','Moon Ritual Kits','Full Moon & New Moon Collections']},
+ {id:'tarot',name:'Tarot & Astrology',subs:['Personal Tarot Reports','Love & Relationship Reports','Career & Money Reports','Monthly Predictions','Zodiac Predictions','Birth Chart Reports','Love Compatibility Reports','Oracle Cards','Tarot Learning Materials']},
+ {id:'consult',name:'Private Consultation',subs:['Private Tarot Reading','Love & Relationship Consultation','Career & Money Consultation','Spiritual Psychology Consultation','Personal Transformation Guidance','Monthly Guidance Membership']},
+ {id:'gift',name:'Luxury Gift Boxes',subs:['Love Attraction Box','Money Mindset Box','Self-Love Box','Protection Box','Zodiac Gift Box','Personalized Spiritual Gift Sets']},
+ {id:'free',name:'Free Resources',page:1,subs:['Free Wallpapers','Free Tarot Messages','Zodiac Insights','Daily Affirmations','Free Spiritual Guides']},
+ {id:'about',name:'About',page:1,subs:['About Teacher Saw Yu Nwe','Brand Story','Our Philosophy','Contact Information']},
+ {id:'support',name:'Support',page:1,subs:['FAQ','How to Order','Payment Methods','Digital Product Delivery','Shipping & Delivery','Refund Policy','Privacy Policy','Terms & Conditions','Contact Us']}
+];
+const DEFAULT={
+ settings:{telegram:'spiritualguidedby_sawyunwe',viber:'',rate:4500,shipping:0,bundleQty:0,bundleOff:0,
+  intro:'သင့်ရည်ရွယ်ချက်ကို နေ့စဉ်သတိရစေမယ့် Spiritual Art၊ Crystal၊ Ritual Collection နဲ့ Private Guidance များ။'},
+ products:[],payments:[],coupons:[],reviews:[],orders:[],extraSubs:{},
+ pages:{
+  'How to Order':'၁။ ပစ္စည်းရွေးပြီး Cart ထဲထည့်ပါ။\n၂။ Checkout တွင် အချက်အလက်ဖြည့်ပြီး ငွေလွှဲပါ။\n၃။ Order Message ကို Telegram / Viber သို့ ပို့ပြီး ငွေလွှဲ Screenshot ပူးတွဲပါ။\n၄။ ဆိုင်မှ အတည်ပြုပြီးနောက် ပစ္စည်း / File ပေးပို့ပါမည်။',
+  'Digital Product Delivery':'ငွေလွှဲအတည်ပြုပြီးနောက် Telegram / Viber မှ File သို့မဟုတ် Download Link ပေးပို့ပါသည်။',
+  'Shipping & Delivery':'ပို့ခနှင့် ကြာချိန်ကို Order အတည်ပြုစဉ် အကြောင်းကြားပါမည်။',
+  'Refund Policy':'Digital ပစ္စည်းများ ပေးပို့ပြီးပါက ငွေပြန်မအမ်းပါ။ ပျက်စီး / မှားယွင်းပါက ဆက်သွယ်ပါ။',
+  'Privacy Policy':'Checkout တွင် ဖြည့်သော အချက်အလက်များကို သင့်ဖုန်း / Browser တွင်သာ သိမ်းပြီး၊ သင်ကိုယ်တိုင် ပို့သော Message မှသာ ဆိုင်သို့ ရောက်ပါသည်။',
+  'Terms & Conditions':'ဝယ်ယူထားသော Digital File များကို ကိုယ်ပိုင်အသုံးပြုရန်သာ ခွင့်ပြုပါသည်။ ပြန်ရောင်း / ဖြန့်ဝေခြင်း မပြုရ။',
+  'FAQ':'Q: Account ဖွင့်ရန် လိုပါသလား?\nA: မလိုပါ။\n\nQ: ဘယ်လို ငွေချေရမလဲ?\nA: Payment Methods တွင် ကြည့်ပါ။'
+ }
+};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const fill=d=>({...structuredClone(DEFAULT),...d,settings:{...DEFAULT.settings,...d?.settings},pages:{...DEFAULT.pages,...d?.pages}});
+let D=fill(window.SHOP_DATA), cart=store.get('cart',{}), wish=store.get('wish',[]), cur='MMK', coupon=null, filter='', sort='new', q='', tab='products', editing=null;
+
+/* draft storage (IndexedDB, holds images) */
+function idb(mode,fn){return new Promise((ok,no)=>{const o=indexedDB.open('syn-shop',1);o.onupgradeneeded=()=>o.result.createObjectStore('k');o.onerror=()=>no(o.error);o.onsuccess=()=>{const t=o.result.transaction('k',mode),r=fn(t.objectStore('k'));t.oncomplete=()=>ok(r.result);t.onerror=()=>no(t.error)}})}
+async function save(){try{await idb('readwrite',s=>s.put(D,'draft'));$('#draft').hidden=false;toast('Draft သိမ်းပြီးပါပြီ')}catch{toast('သိမ်းမရပါ — data.js ကို ချက်ချင်း Download လုပ်ပါ')}}
+
+function sure(el){if(el.dataset.ok)return true;el.dataset.ok=1;el.textContent='ထပ်နှိပ်ပြီး အတည်ပြုပါ';return false}
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t.h);t.h=setTimeout(()=>t.style.display='none',2500)}
+const money=n=>cur==='MMK'?Number(n||0).toLocaleString('en-US')+' MMK':'$'+((n||0)/(D.settings.rate||1)).toFixed(2);
+const allSubs=m=>[...m.subs,...(D.extraSubs[m.id]||[])];
+const menuOf=id=>MENUS.find(m=>m.id===id);
+const prod=id=>D.products.find(p=>p.id===id);
+const soldOut=p=>p.stock!==''&&p.stock!=null&&+p.stock<=0;
+const maxQty=p=>p.menu==='digital'?1:(p.stock===''||p.stock==null?99:+p.stock);
+
+function card(p){return `<article class="card"><div class="ph" data-a="view" data-id="${esc(p.id)}">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}">`:'✦'}${soldOut(p)?'<span class="tag">Sold out</span>':p.offer?'<span class="tag">Special Offer</span>':p.isNew?'<span class="tag">New</span>':''}</div>
+<div class="pad"><small class="muted">${esc(p.sub)}</small><h3>${esc(p.name)}</h3><div class="price">${money(p.price)} ${+p.was?`<s class="muted">${money(p.was)}</s>`:''}</div>
+<div class="row" style="margin-top:auto"><button class="btn sm" data-a="add" data-id="${esc(p.id)}" ${soldOut(p)?'disabled':''}>Add to Cart</button><button class="chip" data-a="wish" data-id="${esc(p.id)}" aria-label="Wishlist">${wish.includes(p.id)?'♥':'♡'}</button></div></div></article>`}
+const grid=(list,msg)=>list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">✦<br>${msg||'Collection အသစ် မကြာမီ ရောက်ပါမည်'}</div>`;
+const sec=(t,h)=>`<section><h2>${esc(t)}</h2>${h}</section>`;
+const sorted=l=>[...l].sort((a,b)=>sort==='low'?a.price-b.price:sort==='high'?b.price-a.price:(b.at||0)-(a.at||0));
+const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+
+function home(){return `<div class="hero"><div class="stars">☾ ✦ ☽</div><p class="brand">PSYCHIC TEACHER DR. SAW YU NWE</p><h1>Wear Your Intention.<br><em>Carry Your Alignment.</em></h1><p class="muted" style="max-width:620px;margin:14px auto">${esc(D.settings.intro)}</p><p class="row" style="justify-content:center"><a class="btn fill" href="#shop/digital">Explore Collection</a><a class="btn" href="#shop/consult">Book Consultation</a></p></div>`
++sec('Featured Collections',`<div class="grid">${MENUS.filter(m=>!m.page).map(m=>`<a class="box card" href="#shop/${m.id}" style="text-align:center"><span style="color:var(--gold);font-size:22px">✧</span><h3>${esc(m.name)}</h3></a>`).join('')}</div>`)
++[['Featured Products','featured'],['Best Sellers','best'],['New Arrivals','isNew'],['Special Offers','offer']].map(([t,k])=>sec(t,grid(D.products.filter(p=>p[k])))).join('')
++sec('Customer Reviews',(D.reviews.length?D.reviews.slice(-6).reverse().map(r=>`<div class="box"><div class="price">${stars(+r.stars||5)}</div><p class="txt">${esc(r.text)}</p><small class="muted">— ${esc(r.name)}${r.product?' · '+esc(r.product):''}</small></div>`).join(''):'<div class="empty">ဝယ်ယူသူများ၏ သုံးသပ်ချက်များ ဤနေရာတွင် ပေါ်လာပါမည်</div>'))}
+
+function shop(id){const m=menuOf(id);if(!m||m.page)return home();
+ const list=sorted(D.products.filter(p=>p.menu===id&&(!filter||p.sub===filter)));
+ return sec(m.name,`<div class="row" style="margin-bottom:12px">${['',...allSubs(m)].map(s=>`<button class="chip ${filter===s?'on':''}" data-a="filter" data-v="${esc(s)}">${esc(s||'All')}</button>`).join('')}</div>${sortSel()}${grid(list)}`)}
+const sortSel=()=>`<select data-c="sort" style="max-width:220px"><option value="new">Newest</option><option value="low" ${sort==='low'?'selected':''}>Price: Low → High</option><option value="high" ${sort==='high'?'selected':''}>Price: High → Low</option></select>`;
+function found(){const k=q.toLowerCase();return grid(sorted(D.products.filter(p=>(p.name+' '+p.sub+' '+p.desc+' '+p.code).toLowerCase().includes(k))),'ရှာမတွေ့ပါ')}
+
+function payList(){return D.payments.length?D.payments.map(p=>`<div class="box"><b class="price">${esc(p.method)}</b><br>${esc(p.name)}<br>${esc(p.number)} <button class="chip" data-a="copy" data-v="${esc(p.number)}">Copy</button>${p.qr?`<br><img src="${esc(p.qr)}" alt="QR" style="max-width:200px">`:''}</div>`).join(''):'<div class="empty">ငွေလွှဲအကောင့်ကို Telegram / Viber မှ မေးမြန်းပါ</div>'}
+const viberHref=()=>'viber://chat?number=%2B'+D.settings.viber.replace(/\D/g,'').replace(/^0/,'95');
+function contacts(){const s=D.settings;return `<div class="row">${s.telegram?`<a class="btn" target="_blank" rel="noopener" href="https://t.me/${encodeURIComponent(s.telegram)}">Telegram @${esc(s.telegram)}</a>`:''}${s.viber?`<a class="btn" href="${viberHref()}">Viber ${esc(s.viber)}</a>`:''}</div>`}
+
+function page(id,sub){const m=menuOf(id);if(!m)return home();sub=sub&&allSubs(m).includes(sub)?sub:allSubs(m)[0];
+ let body=D.pages[sub]?`<div class="box txt">${esc(D.pages[sub])}</div>`:'';
+ if(sub==='Payment Methods')body+=payList();
+ if(sub==='Contact Us'||sub==='Contact Information')body+=contacts();
+ if(id==='free'){const l=D.products.filter(p=>p.menu==='free'&&p.sub===sub);if(l.length)body+=`<div class="grid">${l.map(p=>`<article class="card">${p.img?`<div class="ph" data-a="view" data-id="${esc(p.id)}"><img src="${esc(p.img)}" alt=""></div>`:''}<div class="pad"><h3>${esc(p.name)}</h3><p class="txt muted">${esc(p.desc)}</p>${safeUrl(p.link)?`<a class="btn sm" target="_blank" rel="noopener" href="${esc(p.link)}">Free Download</a>`:''}</div></article>`).join('')}</div>`}
+ return sec(m.name,`<div class="row" style="margin-bottom:14px">${allSubs(m).map(s=>`<a class="chip ${s===sub?'on':''}" href="#page/${id}/${encodeURIComponent(s)}">${esc(s)}</a>`).join('')}</div><h3 style="margin-bottom:10px">${esc(sub)}</h3>${body||'<div class="empty">✦<br>မကြာမီ ဖြည့်သွင်းပါမည်</div>'}`)}
+
+/* cart */
+function totals(){let sub=0,n=0,phys=false;for(const[id,qty]of Object.entries(cart)){const p=prod(id);if(!p){delete cart[id];continue}sub+=p.price*qty;n+=qty;if(!['digital','consult','tarot'].includes(p.menu)||p.sub==='Oracle Cards')phys=true}
+ const s=D.settings,bundle=+s.bundleQty&&n>=+s.bundleQty?Math.round(sub*s.bundleOff/100):0;
+ const c=D.coupons.find(c=>c.code===coupon&&(!c.until||c.until>=new Date().toLocaleDateString('en-CA'))&&sub>=(+c.min||0));
+ const off=c?Math.min(sub-bundle,c.type==='percent'?Math.round((sub-bundle)*c.value/100):+c.value):0;
+ const ship=phys?+s.shipping||0:0;return{sub,n,bundle,off,ship,phys,total:sub-bundle-off+ship,code:c?c.code:''}}
+function count(){$('#count').textContent=totals().n;store.set('cart',cart)}
+function lines(t){return `<p class="row" style="justify-content:space-between">Subtotal <span>${money(t.sub)}</span></p>${t.bundle?`<p>Bundle Offer − ${money(t.bundle)}</p>`:''}${t.off?`<p>Coupon ${esc(t.code)} − ${money(t.off)}</p>`:''}${t.ship?`<p>Shipping + ${money(t.ship)}</p>`:''}<h3 class="price">Total ${money(t.total)}</h3>`}
+function bagHtml(){const t=totals();return `<h2>Your Cart</h2>${Object.entries(cart).map(([id,n])=>{const p=prod(id);return `<div class="box row"><div style="flex:1">${esc(p.name)}<br><span class="price">${money(p.price)}</span></div><button class="chip" data-a="qty" data-id="${esc(id)}" data-v="-1">−</button>${n}<button class="chip" data-a="qty" data-id="${esc(id)}" data-v="1">+</button></div>`}).join('')||'<div class="empty">Cart ထဲတွင် ဘာမှမရှိသေးပါ</div>'}
+${t.n?`<div class="row"><input id="cp" placeholder="Discount Coupon" value="${esc(coupon||'')}" style="flex:1;margin:0"><button class="btn sm" data-a="coupon">Apply</button></div>${lines(t)}<p class="row"><a class="btn fill" href="#checkout" data-a="close">Checkout</a>`:'<p class="row">'}<button class="btn" data-a="close">Close</button></p>`}
+function open(h){const d=$('#dlg');d.innerHTML=h;if(!d.open)d.showModal()}
+
+function checkout(){const t=totals();if(!t.n)return sec('Checkout',grid([],'Cart ထဲတွင် ပစ္စည်းမရှိသေးပါ'));const u=store.get('user',{});
+ const f=(k,l,r)=>`<label>${l}<input name="${k}" value="${esc(u[k])}" ${r?'required':''}></label>`;
+ return sec('Checkout',`<div class="box">${Object.entries(cart).map(([id,n])=>`<p>${esc(prod(id).name)} × ${n}</p>`).join('')}${lines(t)}</div><h3>ငွေလွှဲရန်</h3>${payList()}<form data-f="order" class="box">${f('name','အမည် *',1)}${f('phone','ဖုန်းနံပါတ် *',1)}${f('tg','Telegram Username / Viber')}${t.phys?f('address','ပို့ရမည့်လိပ်စာ *',1):''}
+<label>ငွေပေးချေမှု<select name="pay">${D.payments.map(p=>`<option>${esc(p.method)}</option>`).join('')||'<option>ဆိုင်နှင့် ညှိမည်</option>'}</select></label>${f('txn','ငွေလွှဲ Transaction ID (နောက်ဆုံး ၆ လုံး)')}<label>မှတ်ချက် / မွေးသက္ကရာဇ် (Reading အတွက်)<textarea name="note"></textarea></label><button class="btn fill">Order Message ပြုလုပ်မည်</button></form>`)}
+function placeOrder(fd){const t=totals(),v=Object.fromEntries(fd),code='SYN-'+Date.now().toString(36).toUpperCase().slice(-6);
+ const msg=[`🌙 New Order ${code}`,...Object.entries(cart).map(([id,n])=>{const p=prod(id);return `• ${p.code?p.code+' ':''}${p.name} × ${n} = ${(p.price*n).toLocaleString('en-US')} MMK`}),t.bundle?`Bundle: -${t.bundle}`:'',t.off?`Coupon ${t.code}: -${t.off}`:'',t.ship?`Shipping: ${t.ship}`:'',`Total: ${t.total.toLocaleString('en-US')} MMK`,'',`Name: ${v.name}`,`Phone: ${v.phone}`,v.tg&&`Contact: ${v.tg}`,v.address&&`Address: ${v.address}`,`Payment: ${v.pay}`,v.txn&&`Txn: ${v.txn}`,v.note&&`Note: ${v.note}`].filter(x=>x!==''&&x!==undefined&&x!==false).join('\n');
+ store.set('user',{name:v.name,phone:v.phone,tg:v.tg,address:v.address||''});store.set('history',[{code,msg,date:new Date().toLocaleDateString('en-CA')},...store.get('history',[])].slice(0,30));
+ const s=D.settings;open(`<h2>Order ${code}</h2><p>Order <b>မပို့ရသေးပါ</b>။ အောက်က ခလုတ်ဖြင့် ပို့ပြီး ငွေလွှဲ Screenshot ပူးတွဲပေးပါ။</p><pre>${esc(msg)}</pre><div class="row"><button class="btn" data-a="copy" data-v="${esc(msg)}">Copy</button>${s.telegram?`<a class="btn fill" target="_blank" rel="noopener" href="https://t.me/${encodeURIComponent(s.telegram)}?text=${encodeURIComponent(msg)}">Telegram သို့ပို့</a>`:''}${s.viber?`<a class="btn" data-a="copy" data-v="${esc(msg)}" href="${viberHref()}">Copy + Viber ဖွင့်</a>`:''}<button class="btn" data-a="done">ပို့ပြီးပါပြီ</button></div>`)}
+
+function account(){const u=store.get('user',{}),h=store.get('history',[]);return sec('My Account',`<p class="muted">ဤဖုန်း / Browser ထဲတွင်သာ သိမ်းထားပါသည်။</p><div class="box">${esc(u.name||'Guest')} ${esc(u.phone||'')}<br><button class="chip" data-a="forget">အချက်အလက် ဖျက်မည်</button></div>${h.map(o=>`<details class="box"><summary>${esc(o.code)} · ${esc(o.date)}</summary><pre>${esc(o.msg)}</pre></details>`).join('')||'<div class="empty">Order မရှိသေးပါ</div>'}`)}
+function track(){return sec('Order Tracking',`<form data-f="track" class="box"><label>Order Code<input name="code" placeholder="SYN-XXXXXX" required></label><button class="btn">စစ်မည်</button><p id="tres" class="price"></p></form>`)}
+
+/* admin */
+const STATUS=['Pending','Paid','Processing','Shipped / Delivered','Cancelled'];
+const F=(n,l,v='',type='text',x='')=>`<label>${l}<input name="${n}" type="${type}" value="${esc(v)}" ${x}></label>`;
+const rows=(list,key,label)=>list.map((x,i)=>`<div class="box row"><span style="flex:1">${label(x)}</span><button class="chip" data-a="del" data-k="${key}" data-i="${i}">ဖျက်</button></div>`).join('');
+function admin(){const s=D.settings,p=prod(editing)||{};let h='';
+ if(tab==='products'){const opts=MENUS.filter(m=>!m.page||m.id==='free').flatMap(m=>allSubs(m).map(x=>`<option value="${esc(m.id+'|'+x)}" ${p.menu===m.id&&p.sub===x?'selected':''}>${esc(m.name+' › '+x)}</option>`));
+  h=`<form data-f="product" class="box"><h3>${p.id?'ပြင်ဆင်ရန်':'ပစ္စည်းအသစ်'}</h3>${F('name','အမည် *',p.name,'text','required')}${F('code','Code',p.code)}<label>Category<select name="cat">${opts.join('')}</select></label>${F('price','ဈေး (MMK)',p.price??0,'number','min="0" required')}${F('was','မူရင်းဈေး (လျှော့ဈေးဖြစ်လျှင်)',p.was,'number')}${F('stock','Stock (အကန့်အသတ်မရှိလျှင် ကွက်လပ်)',p.stock,'number','min="0"')}<label>ဖော်ပြချက်<textarea name="desc">${esc(p.desc)}</textarea></label><label>ပုံ (Preview)<input type="file" name="file" accept="image/*"></label><label><input type="checkbox" name="wm" checked>ပုံပေါ် Watermark ထည့်မည်</label>${F('link','Free Download Link (Free Resources အတွက်သာ)',p.link,'url')}${[['featured','Featured'],['best','Best Seller'],['isNew','New Arrival'],['offer','Special Offer']].map(([k,l])=>`<label><input type="checkbox" name="${k}" ${p[k]?'checked':''}>${l}</label>`).join('')}<button class="btn fill">သိမ်းမည်</button></form>`
+  +D.products.map(x=>`<div class="box row"><span style="flex:1">${esc(x.name)}<br><small class="muted">${esc(x.sub)} · ${money(x.price)} · Stock: ${esc(x.stock===''?'∞':x.stock)}</small></span><button class="chip" data-a="edit" data-id="${esc(x.id)}">ပြင်</button><button class="chip" data-a="del" data-k="products" data-i="${D.products.indexOf(x)}">ဖျက်</button></div>`).join('')}
+ if(tab==='orders'){const paid=D.orders.filter(o=>!['Pending','Cancelled'].includes(o.status)),by={};paid.forEach(o=>by[o.month]=(by[o.month]||0)+ +o.amount);
+  h=`<div class="box"><h3>Sales Analytics</h3><p>Orders ${D.orders.length} · ငွေရပြီး ${paid.length}</p><p class="price">${money(paid.reduce((a,o)=>a+ +o.amount,0))}</p>${Object.entries(by).sort().map(([m,v])=>`<p>${esc(m)} — ${money(v)}</p>`).join('')}</div><form data-f="ord" class="box">${F('code','Order Code','','text','required')}${F('amount','ပမာဏ (MMK)','','number')}<label>Status<select name="status">${STATUS.map(x=>`<option>${x}</option>`).join('')}</select></label><p class="muted">Code တူလျှင် Status ကို Update လုပ်ပါမည်။ Code, ပမာဏ, Status သည် Publish ဖိုင်တွင် ပါဝင်ပါသည်။</p><button class="btn">သိမ်းမည်</button></form>`+rows(D.orders,'orders',o=>`${esc(o.code)} · ${esc(o.status)} · ${money(o.amount)}`)}
+ if(tab==='payments')h=`<form data-f="settings" class="box">${F('telegram','Telegram Username (@ မပါ)',s.telegram)}${F('viber','Viber ဖုန်းနံပါတ်',s.viber,'tel')}${F('rate','1 USD = ? MMK (ယနေ့နှုန်း စစ်ထည့်ပါ)',s.rate,'number','min="1"')}${F('shipping','ပို့ခ (MMK)',s.shipping,'number')}${F('bundleQty','Bundle: ဘယ်နှခုဝယ်လျှင် (0 = ပိတ်)',s.bundleQty,'number')}${F('bundleOff','Bundle လျှော့ %',s.bundleOff,'number','min="0" max="100"')}<label>Home မိတ်ဆက်စာ<textarea name="intro">${esc(s.intro)}</textarea></label><button class="btn">သိမ်းမည်</button></form><form data-f="pay" class="box"><h3>ငွေလက်ခံ Account</h3>${F('method','KBZPay / WavePay / Bank','','text','required')}${F('name','Account အမည်','','text','required')}${F('number','ဖုန်း / Account နံပါတ်','','text','required')}<label>QR ပုံ<input type="file" name="file" accept="image/*"></label><button class="btn">ထည့်မည်</button></form>`+rows(D.payments,'payments',x=>esc(x.method+' · '+x.name+' · '+x.number));
+ if(tab==='promo')h=`<form data-f="coupon" class="box"><h3>Coupon</h3>${F('code','Code','','text','required')}<label>အမျိုးအစား<select name="type"><option value="percent">%</option><option value="fixed">MMK</option></select></label>${F('value','တန်ဖိုး','','number','required min="0"')}${F('min','အနည်းဆုံး ဝယ်ငွေ','','number')}${F('until','သက်တမ်းကုန်ရက်','','date')}<button class="btn">ထည့်မည်</button></form>`+rows(D.coupons,'coupons',c=>esc(c.code+' · '+c.value+(c.type==='percent'?'%':' MMK')))+`<form data-f="review" class="box"><h3>Customer Review (တကယ်ရရှိသော Review ကို ခွင့်ပြုချက်ဖြင့်သာ)</h3>${F('name','Customer အမည်','','text','required')}${F('product','ပစ္စည်း')}${F('stars','ကြယ် (1-5)',5,'number','min="1" max="5"')}<label>Review<textarea name="text" required></textarea></label><button class="btn">ထည့်မည်</button></form>`+rows(D.reviews,'reviews',r=>esc(r.name+': '+r.text));
+ if(tab==='pages'){const names=MENUS.filter(m=>m.page).flatMap(allSubs);h=`<form data-f="page" class="box"><h3>စာမျက်နှာ စာသား</h3><label>Page<select name="k" data-c="pagepick">${names.map(n=>`<option>${esc(n)}</option>`).join('')}</select></label><textarea name="v" rows="9">${esc(D.pages[names[0]])}</textarea><button class="btn">သိမ်းမည်</button></form><form data-f="subs" class="box"><h3>Category အသစ် ထပ်ထည့်</h3><label>Menu<select name="m">${MENUS.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join('')}</select></label>${F('v','Category အမည်','','text','required')}<button class="btn">ထည့်မည်</button></form>`+Object.entries(D.extraSubs).flatMap(([m,a])=>a.map((x,i)=>`<div class="box row"><span style="flex:1">${esc(menuOf(m).name+' › '+x)}</span><button class="chip" data-a="delsub" data-k="${m}" data-i="${i}">ဖျက်</button></div>`)).join('')}
+ return sec('Admin Dashboard',`<div class="box">ပြင်ဆင်ချက်များသည် ဤ Browser ထဲမှာသာ Draft ဖြစ်ပါသည်။ Customer များမြင်ရန် <b>data.js Download</b> လုပ်ပြီး Web Host ပေါ် ပြန်တင်ပါ။<div class="row" style="margin-top:8px"><button class="btn fill" data-a="export">data.js Download</button><label class="btn sm">data.js ပြန်ဖွင့်<input type="file" data-c="import" accept=".js" hidden></label><button class="btn sm" data-a="reset">Draft ဖျက်</button></div></div><div class="row" style="margin-bottom:12px">${[['products','Products & Stock'],['orders','Orders & Sales'],['payments','Payment & Shop'],['promo','Coupon & Review'],['pages','Pages & Menu']].map(([k,l])=>`<button class="chip ${tab===k?'on':''}" data-a="tab" data-v="${k}">${l}</button>`).join('')}</div>${h}`)}
+
+/* resize + watermark before anything is published, so originals never go online */
+async function shrink(file,mark){const b=await createImageBitmap(file),k=Math.min(1,700/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;const x=c.getContext('2d');x.drawImage(b,0,0,c.width,c.height);
+ if(mark){x.translate(c.width/2,c.height/2);x.rotate(-.45);x.font=`${Math.max(12,c.width/22)}px serif`;x.textAlign='center';x.fillStyle='rgba(255,255,255,.35)';x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=3;const g=c.height/5;for(let i=-3;i<=3;i++)x.fillText('@'+D.settings.telegram+' • PREVIEW',0,i*g)}
+ return c.toDataURL('image/jpeg',.8)}
+
+function render(){const[r,a,b]=location.hash.slice(1).split('/').map(x=>{try{return decodeURIComponent(x)}catch{return ''}});
+ $('#nav').innerHTML=[['home','Home','#home'],...MENUS.map(m=>[m.id,m.name,m.page?'#page/'+m.id:'#shop/'+m.id])].map(([id,n,h])=>`<a class="${(a||r||'home')===id?'on':''}" href="${h}">${n}</a>`).join('');
+ $('#menu').innerHTML=$('#nav').innerHTML+'<a href="#track">Order Tracking</a><a href="#account">My Account</a>';
+ $('#app').innerHTML=r==='shop'?shop(a):r==='page'?page(a,b):r==='checkout'?checkout():r==='account'?account():r==='track'?track():r==='admin'?admin()
+ :r==='wishlist'?sec('Wishlist',grid(D.products.filter(p=>wish.includes(p.id)),'နှစ်သက်သော ပစ္စည်း မရှိသေးပါ'))
+ :r==='search'?sec('Search',`<input id="q" placeholder="အမည် / Code ဖြင့် ရှာပါ" value="${esc(q)}"><div id="found">${found()}</div>`):home();
+ $('#curBtn').textContent=cur;count()}
+
+const lists={add(id){const p=prod(id);if(!p||soldOut(p))return;cart[id]=Math.min(maxQty(p),(cart[id]||0)+1);count();toast('Cart ထဲ ထည့်ပြီးပါပြီ')}};
+document.addEventListener('click',async e=>{if(e.target.closest('#menu a'))$('#menu').classList.remove('open');
+ const el=e.target.closest('[data-a]');if(!el)return;const{a,id,v,k,i}=el.dataset,d=$('#dlg');
+ if(a==='menu')$('#menu').classList.toggle('open');
+ else if(a==='cur'){cur=cur==='MMK'?'USD':'MMK';render()}
+ else if(a==='add')lists.add(id);
+ else if(a==='wish'){wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];store.set('wish',wish);render()}
+ else if(a==='filter'){filter=v;render()}
+ else if(a==='bag')open(bagHtml());
+ else if(a==='close')d.close();
+ else if(a==='qty'){const n=Math.min(maxQty(prod(id)),cart[id]+ +v);n>0?cart[id]=n:delete cart[id];count();open(bagHtml())}
+ else if(a==='coupon'){coupon=$('#cp').value.trim().toUpperCase();toast(totals().code?'Coupon သုံးပြီးပါပြီ':'Coupon မမှန်ပါ');open(bagHtml());if(location.hash==='#checkout')render()}
+ else if(a==='view'){const p=prod(id),rv=D.reviews.filter(r=>r.product===p.name);open(`${p.img?`<img src="${esc(p.img)}" alt="">`:''}<small class="muted">${esc(p.sub)} ${esc(p.code)}</small><h2>${esc(p.name)}</h2><p class="price">${money(p.price)}</p><p class="txt">${esc(p.desc)}</p>${rv.map(r=>`<div class="box">${stars(+r.stars||5)}<br>${esc(r.text)} — ${esc(r.name)}</div>`).join('')}<div class="row">${p.menu==='free'?(safeUrl(p.link)?`<a class="btn fill" target="_blank" rel="noopener" href="${esc(p.link)}">Free Download</a>`:''):`<button class="btn fill" data-a="add" data-id="${esc(p.id)}">Add to Cart</button>`}<a class="btn" target="_blank" rel="noopener" href="https://t.me/${encodeURIComponent(D.settings.telegram)}?text=${encodeURIComponent('Review / မေးမြန်းရန်: '+p.name)}">Review ပေး / မေးမည်</a><button class="btn" data-a="close">Close</button></div>`)}
+ else if(a==='copy'){try{await navigator.clipboard.writeText(v);toast('Copy ကူးပြီးပါပြီ')}catch{toast('စာကို ဖိထားပြီး Copy ကူးပါ')}}
+ else if(a==='done'){cart={};coupon=null;d.close();location.hash='account';count()}
+ else if(a==='forget'){store.set('user',{});store.set('history',[]);render()}
+ else if(a==='tab'){tab=v;editing=null;render()}
+ else if(a==='edit'){editing=id;render();scrollTo(0,0)}
+ else if(a==='del'){if(sure(el)){D[k].splice(+i,1);editing=null;await save();render()}}
+ else if(a==='delsub'){D.extraSubs[k].splice(+i,1);await save();render()}
+ else if(a==='export'){const u=URL.createObjectURL(new Blob(['window.SHOP_DATA = '+JSON.stringify(D)+';'],{type:'text/javascript'})),l=document.createElement('a');l.href=u;l.download='data.js';l.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+ else if(a==='reset'){if(sure(el)){await idb('readwrite',s=>s.delete('draft'));location.reload()}}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;$('#found').innerHTML=found()}});
+document.addEventListener('change',async e=>{const c=e.target.dataset.c;
+ if(c==='sort'){sort=e.target.value;render()}
+ if(c==='pagepick')e.target.form.elements.v.value=D.pages[e.target.value]||'';
+ if(c==='import'){try{const t=await e.target.files[0].text();D=fill(JSON.parse(t.slice(t.indexOf('=')+1).trim().replace(/;$/,'')));await save();render()}catch{toast('ဖိုင် ဖတ်မရပါ')}}});
+document.addEventListener('submit',async e=>{e.preventDefault();const form=e.target,kind=form.dataset.f,fd=new FormData(form),v=Object.fromEntries(fd),file=fd.get('file');delete v.file;
+ if(kind==='order')return placeOrder(fd);
+ if(kind==='track'){const o=D.orders.find(o=>o.code===v.code.trim().toUpperCase());$('#tres').textContent=o?`${o.code}: ${o.status}`:'မတွေ့သေးပါ — ဆိုင်သို့ ဆက်သွယ်ပါ';return}
+ try{
+ if(kind==='product'){const old=prod(editing)||{},[menu,sub]=v.cat.split('|');const p={id:old.id||'p'+Date.now(),at:old.at||Date.now(),img:old.img||'',name:v.name,code:v.code,menu,sub,price:+v.price,was:v.was,stock:v.stock,desc:v.desc,link:v.link,featured:!!v.featured,best:!!v.best,isNew:!!v.isNew,offer:!!v.offer};
+  if(file.size)p.img=await shrink(file,!!v.wm);const n=D.products.findIndex(x=>x.id===p.id);n<0?D.products.push(p):D.products[n]=p;editing=null}
+ if(kind==='ord'){const code=v.code.trim().toUpperCase(),o=D.orders.find(o=>o.code===code);if(o){o.status=v.status;if(v.amount)o.amount=+v.amount}else D.orders.push({code,status:v.status,amount:+v.amount,month:new Date().toLocaleDateString('en-CA').slice(0,7)})}
+ if(kind==='settings')Object.assign(D.settings,v,{telegram:v.telegram.trim().replace(/^@/,'')});
+ if(kind==='pay')D.payments.push({...v,qr:file.size?await shrink(file,false):''});
+ if(kind==='coupon')D.coupons.push({...v,code:v.code.trim().toUpperCase()});
+ if(kind==='review')D.reviews.push(v);
+ if(kind==='page')D.pages[v.k]=v.v;
+ if(kind==='subs')(D.extraSubs[v.m]||=[]).push(v.v.trim().replace(/\|/g,'/'));
+ await save();if(kind!=='page')render()
+ }catch{toast('ပုံ / အချက်အလက် သိမ်းမရပါ — JPG / PNG ဖြင့် ထပ်စမ်းပါ')}});
+addEventListener('hashchange',()=>{filter='';$('#dlg').close();render();scrollTo(0,0)});
+render();
+idb('readonly',s=>s.get('draft')).then(d=>{if(d){D=fill(d);$('#draft').hidden=false;render()}}).catch(()=>{});
+</script>
+</body>
+</html>
