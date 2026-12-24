@@ -93,7 +93,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0;font-size
 <footer><div class="wrap">
   <p class="brand">DR. SAW YU NWE</p>
   <p>ဤ Website ရှိ ပစ္စည်းများနှင့် ဝန်ဆောင်မှုများသည် စိတ်တည်ငြိမ်မှု၊ အာရုံစူးစိုက်မှုနှင့် Spiritual Inspiration အတွက်ဖြစ်ပြီး ဆေးဘက်၊ စိတ်ကျန်းမာရေး၊ ဥပဒေ၊ ငွေကြေး အကြံဉာဏ်များကို အစားထိုးခြင်း မဟုတ်ပါ။ ရလဒ်ကို အာမမခံပါ။</p>
-  <p class="row" style="margin-top:10px"><a href="#account">My Account</a> · <a href="#track">Order Tracking</a> · <a href="#page/support/Privacy Policy">Privacy</a> · <a href="#admin">Admin</a></p>
+  <p class="row" style="margin-top:10px"><a href="#account">My Account</a> · <a href="#track">Order Tracking</a> · <a href="#page/support/Privacy Policy">Privacy</a></p>
 </div></footer>
 <dialog id="dlg"></dialog>
 <div id="toast"></div>
@@ -161,7 +161,7 @@ function fallbackCopy(t,msg){const a=document.createElement('textarea');a.value=
 function renderNav(activeHash){
  const links=[{h:'#home',t:'Home'},...MENUS.map(m=>({h:m.page?`#page/${m.id}`:`#shop/${m.id}`,t:m.name}))];
  $('#nav').innerHTML=links.map(l=>`<a href="${l.h}" class="${activeHash.startsWith(l.h)?'on':''}">${esc(l.t)}</a>`).join('');
- $('#menu').innerHTML=[...links,{h:'#account',t:'My Account'},{h:'#track',t:'Order Tracking'},{h:'#admin',t:'✦ Shop Admin'}].map(l=>`<a href="${l.h}" data-a="closemenu">${esc(l.t)}</a>`).join('');
+ $('#menu').innerHTML=[...links,{h:'#account',t:'My Account'},{h:'#track',t:'Order Tracking'}].map(l=>`<a href="${l.h}" data-a="closemenu">${esc(l.t)}</a>`).join('');
 }
 
 function card(p){return `<article class="card"><div class="ph" data-a="view" data-id="${esc(p.id)}">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}">`:'✦'}${soldOut(p)?'<span class="tag">Sold out</span>':p.offer?'<span class="tag">Special Offer</span>':p.isNew?'<span class="tag">New</span>':''}</div>
