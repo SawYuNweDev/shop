@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my4dmvt9ouw8",
+      "menu": "consult",
+      "sub": "Private Consultation",
+      "name": "Quick Clarity Call (15 Min)",
+      "price": 39900,
+      "was": 0,
+      "stock": "",
+      "code": "Ph-call",
+      "img": "./images/prod-1798286976976-9nft.jpg",
+      "desc": "✨  Phone Call Sessions ✨\nစာရိုက်စောင့်နေစရာမလိုဘဲ စိတ်ထဲရှုပ်ထွေးနေသမျှ ဆုံးဖြတ်ရခက်နေသမျှကို Phone Call မှတစ်ဆင့် တိုက်ရိုက်မေးမြန်းဆွေးနွေးနိုင်မယ့် သီးသန့် Session များ ဖြစ်ပါတယ်\n\nQuick Clarity Call (15 Min) — 39,900 MMK\nအရေးကြီးကိစ္စ တစ်ခုတည်းကို အချိန်တိုအတွင်း အဓိကကျကျ မေးမြန်းလိုသူများအတွက်",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": true,
+      "featured": true,
+      "best": true,
+      "isNew": false,
+      "offer": true,
+      "at": 1798286976909
+    },
+    {
       "id": "p_my4bf5kcjxe7",
       "menu": "hidden",
       "sub": "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤",
