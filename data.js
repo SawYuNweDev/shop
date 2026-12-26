@@ -383,8 +383,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my41jypg4jwg",
-      "menu": "tarot",
-      "sub": "Tarot & Astrology",
+      "menu": "consult",
+      "sub": "Right Person & Marriage",
       "name": "ဖူးစာရှင်နှင့် အနာဂတ်အိမ်ထောင်ရေး",
       "price": 29900,
       "was": 49900,
@@ -495,7 +495,8 @@ window.SHOP_DATA = {
       "♟️ လူယုံ၊ သစ္စာဖောက်မှုနှင့် စီးပွားရေးလုံခြုံမှု မဟာဗျူဟာ မီနူး",
       "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
       "🏡 အိမ်၊ ခြံ၊ မြေနှင့် ပိုင်ဆိုင်မှု အထူးမီနူး 🏡",
-      "Future Guidance"
+      "Future Guidance",
+      "Right Person & Marriage"
     ],
     "tarot": [
       "Tarot & Astrology",
