@@ -12,7 +12,8 @@ window.SHOP_DATA = {
     "digital": "./images/cover-1798257880777-u0h1.jpg",
     "tarot": "./images/cover-1798258085110-ryd9.jpg",
     "hidden": "./images/cover-1798258089511-8v12.jpg",
-    "ritual": "./images/cover-1798258095720-7398.jpg"
+    "ritual": "./images/cover-1798258095720-7398.jpg",
+    "charm": "./images/cover-1798258117105-1iqv.jpg"
   },
   "products": [
     {
