@@ -22,8 +22,8 @@ window.SHOP_DATA = {
   "products": [
     {
       "id": "p_my4dtsvar471",
-      "menu": "hidden",
-      "sub": "✨  Phone Call Sessions ✨",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "Deep-Dive Consultation (30 Min)",
       "price": 69900,
       "was": 0,
