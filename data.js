@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my45rbwgov34",
+      "menu": "consult",
+      "sub": "Private Consultation",
+      "name": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
+      "price": 29900,
+      "was": 0,
+      "stock": "",
+      "code": "OnebyOne-1001",
+      "img": "https://t.me/spiritualguidedby_sawyunwe",
+      "desc": "✨ လူတွေ့ 1-on-1 Tarot & Psychological Consultation (ရန်ကုန် — လှည်းတန်း) ✨\nBy Dr. Saw Yu Nwe | Premium Tarot & Psychological Consultant\n\nဖုန်းထဲကနေ စာပို့မေးရုံနဲ့ အားမရဘူး…\nဆရာမနဲ့ မျက်နှာချင်းဆိုင် ထိုင်ပြီး ကိုယ့်ဘဝရဲ့ အရေးကြီးဆုံး မေးခွန်းတွေ၊ ဝေခွဲမရဖြစ်နေတဲ့ ဆုံးဖြတ်ချက်တွေကို နက်နက်ရှိုင်းရှိုင်း ဖြေရှင်းချင်သူတွေအတွက် သီးသန့် လူတွေ့ Session ဖွင့်လှစ်ထားပါပြီ။\n\nတစ်နေ့လျှင် အရည်အသွေးအပြည့် ဟောပြောပေးနိုင်ဖို့ လူဦးရေ 7ယောက်သာ ကန့်သတ်ချက်နဲ့သာ လက်ခံပေးသွားမှာ ဖြစ်ပါတယ်။\n\n📍 နေရာ — Remax Cafe (လှည်းတန်း၊ ကမာရွတ်မြို့နယ်၊ ရန်ကုန်)\n🕛 အချိန် — နေ့လည် 12:00 PM မှ ညနေ 5:00 PM အထိ\n🎟️ ကန့်သတ်ချက် — တစ်ရက်လျှင် (၇) ဦးသာ (ကြိုတင် Booking ယူသူ ဦးစားပေး)\n\n⚡ Express Entry — 29,900 MMK (10 မိနစ်)\n(အနိမ့်ဆုံး / အမြန်ဆုံး အဖြေလိုချင်သူများအတွက်)\n• သိလိုသော မေးခွန်း (၅) ခုကို မျက်နှာချင်းဆိုင် တိုက်ရိုက်မေးမြန်း အဖြေယူနိုင်ပါမည်။",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": false,
+      "featured": true,
+      "best": true,
+      "isNew": true,
+      "offer": true,
+      "at": 1798273747456
+    },
+    {
       "id": "p_my451uwy385h",
       "menu": "consult",
       "sub": "Private Consultation",
