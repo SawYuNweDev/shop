@@ -1,9 +1,9 @@
 window.SHOP_DATA = {
   "settings": {
     "telegram": "spiritualguidedby_sawyunwe",
-    "viber": "",
+    "viber": "09972220101",
     "rate": 4500,
-    "shipping": 0,
+    "shipping": 4500,
     "bundleQty": 0,
     "bundleOff": 0,
     "intro": "သင့်ရည်ရွယ်ချက်ကို နေ့စဉ်သတိရစေမယ့် Spiritual Art၊ Crystal၊ Ritual Collection နဲ့ Private Guidance များ။"
@@ -819,7 +819,14 @@ window.SHOP_DATA = {
       "at": 1798245234958
     }
   ],
-  "payments": [],
+  "payments": [
+    {
+      "method": "KBZ Pay / Wave Pay",
+      "name": "SawYuNwe",
+      "number": "09972220101",
+      "qr": "./images/qr-1798312989209-u0do.jpg"
+    }
+  ],
   "coupons": [],
   "reviews": [],
   "orders": [],
