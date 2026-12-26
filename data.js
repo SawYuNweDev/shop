@@ -402,8 +402,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my4105tbghkz",
-      "menu": "tarot",
-      "sub": "Astrology",
+      "menu": "consult",
+      "sub": "Future Guidance",
       "name": "အလုပ်အကိုင်၊ အခွင့်အရေးနှင့် Career အောင်မြင်မှု လမ်းကြောင်း",
       "price": 29900,
       "was": 49900,
