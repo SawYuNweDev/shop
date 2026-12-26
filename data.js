@@ -10,7 +10,7 @@ window.SHOP_DATA = {
   },
   "covers": {
     "digital": "./images/cover-1798257880777-u0h1.jpg",
-    "hidden": "./images/cover-1798257990970-u73i.jpg"
+    "hidden": "./images/cover-1798258000314-jggo.jpg"
   },
   "products": [
     {
