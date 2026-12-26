@@ -307,8 +307,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my42l6hbahni",
-      "menu": "hidden",
-      "sub": "သူတို့လုပ်ရပ်တွေရဲ့ နောက်ဆက်တွဲ",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "♟️ KARMA Reading  သူတို့လုပ်ရပ်တွေရဲ့ နောက်ဆက်တွဲ",
       "price": 29900,
       "was": 49900,
@@ -320,7 +320,7 @@ window.SHOP_DATA = {
       "noMock": true,
       "featured": true,
       "best": true,
-      "isNew": false,
+      "isNew": true,
       "offer": true,
       "at": 1798268421647
     },
