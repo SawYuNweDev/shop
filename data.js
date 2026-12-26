@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my4rzfqe7utf",
+      "menu": "consult",
+      "sub": "Express Reading",
+      "name": "Express Reading",
+      "price": 10000,
+      "was": 15000,
+      "stock": "",
+      "code": "Express-1001",
+      "img": "./images/prod-1798311077277-ne8v.jpg",
+      "desc": "စိတ်ထဲမှာ သိချင်နေတာလေးတွေ ရှိနေလား? ✨\nExpress Reading လေး ဖွင့်ပေးထားပါတယ်။\nမေးခွန်း ၁ ခု - 10,000 ကျပ် (1Q - 10,000 Ks)\nခေါင်းစဉ် ကန့်သတ်ချက် မရှိပါဘူး အချစ်ရေးလားအလုပ်အကိုင်နဲ့ ငွေကြေးလား ရှေ့ဆက်ရမယ့် လမ်းကြောင်းလား ဒါမှမဟုတ် တခြား ကိုယ်သိချင်နေတဲ့ အကြောင်းအရာလား — ကြိုက်တဲ့ မေးခွန်းကို လွတ်လပ်စွာ မေးမြန်းလို့ ရပါတယ်။\nအဖြေကို အမြန်သိချင်သူတွေအတွက် အဆင်ပြေအောင် စီစဉ်ပေးထားတာမို့ Telegram/ Viber -09972220101 မှာ \"Express\" လို့ လာပြောလိုက်ရုံပါပဲ",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": true,
+      "featured": true,
+      "best": true,
+      "isNew": true,
+      "offer": true,
+      "at": 1798311077222
+    },
+    {
       "id": "p_my4rpw3p3cjk",
       "menu": "hidden",
       "sub": "အချစ်ကံ ဘာလို့ အမြဲလွဲပြီး လူမှား ဝဋ်ကြွေးများနဲ့ပဲ ထပ်တလဲလဲ ဆုံနေရတာလဲ",
@@ -735,7 +754,8 @@ window.SHOP_DATA = {
       "🏡 အိမ်၊ ခြံ၊ မြေနှင့် ပိုင်ဆိုင်မှု အထူးမီနူး 🏡",
       "Future Guidance",
       "Right Person & Marriage",
-      "Education Tarot Consultation"
+      "Education Tarot Consultation",
+      "Express Reading"
     ],
     "tarot": [
       "Tarot & Astrology",
