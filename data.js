@@ -421,7 +421,7 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my40gaxgh9pg",
-      "menu": "tarot",
+      "menu": "consult",
       "sub": "Future Guidance",
       "name": "THE BUSINESS & WEALTH BLUEPRINT",
       "price": 29900,
@@ -494,7 +494,8 @@ window.SHOP_DATA = {
     "consult": [
       "♟️ လူယုံ၊ သစ္စာဖောက်မှုနှင့် စီးပွားရေးလုံခြုံမှု မဟာဗျူဟာ မီနူး",
       "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
-      "🏡 အိမ်၊ ခြံ၊ မြေနှင့် ပိုင်ဆိုင်မှု အထူးမီနူး 🏡"
+      "🏡 အိမ်၊ ခြံ၊ မြေနှင့် ပိုင်ဆိုင်မှု အထူးမီနူး 🏡",
+      "Future Guidance"
     ],
     "tarot": [
       "Tarot & Astrology",
