@@ -460,7 +460,7 @@ window.SHOP_DATA = {
     {
       "id": "p_my3os7imr6u8",
       "menu": "consult",
-      "sub": "♟️ လူယုံ၊ သစ္စာဖောက်မှုနှင့် စီးပွားရေးလုံခြုံမှု မဟာဗျူဟာ မီနူး",
+      "sub": "VIP Packages",
       "name": "Corporate Loyalty & Business Security Strategy Reading",
       "price": 150000,
       "was": 150000,
