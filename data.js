@@ -41,8 +41,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my4dq02r7ayz",
-      "menu": "hidden",
-      "sub": "✨  Phone Call Sessions ✨",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "Special Call (20 Min)",
       "price": 49900,
       "was": 0,
