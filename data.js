@@ -155,8 +155,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my49wo3n7yna",
-      "menu": "hidden",
-      "sub": "🏛️ သိုက်ဆက်၊ အစောင့်အရှောက်နှင့် ကွယ်လွန်သူ သတင်းစကား အထူးမီနူး 🏛️",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "🏛️ သိုက်ဆက်၊ အစောင့်အရှောက်နှင့် ကွယ်လွန်သူ သတင်းစကား အထူးမီနူး 🏛️ (VIP အမြင့်ဆုံး)",
       "price": 250000,
       "was": 500000,
@@ -174,8 +174,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my49dj0v93yf",
-      "menu": "tarot",
-      "sub": "Tarot & Astrology",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "🎓 ပညာရေးနှင့် အနာဂတ် အထူးမီနူး 🎓",
       "price": 69900,
       "was": 100000,
@@ -288,8 +288,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my43ljr6rgwu",
-      "menu": "tarot",
-      "sub": "Tarot & Astrology",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "⚖️ ဆုံးဖြတ်ချက် အထူးမီနူး ⚖️",
       "price": 39900,
       "was": 69900,
