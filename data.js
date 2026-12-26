@@ -326,8 +326,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my42b4m1thpj",
-      "menu": "tarot",
-      "sub": "Tarot & Astrology",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "WHICH COUNTRY IS RIGHT FOR ME?",
       "price": 29900,
       "was": 49900,
@@ -502,7 +502,8 @@ window.SHOP_DATA = {
     "tarot": [
       "Tarot & Astrology",
       "🔮 အနာဂတ် ဟောစာတမ်း အထူးမီနူး 🔮",
-      "OVERSEAS DESTINY & OPPORTUNITY Tarot Reading"
+      "OVERSEAS DESTINY & OPPORTUNITY Tarot Reading",
+      "အနာဂတ် နိုင်ငံခြားကံ"
     ]
   },
   "pages": {
