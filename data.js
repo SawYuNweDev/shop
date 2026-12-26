@@ -10,10 +10,14 @@ window.SHOP_DATA = {
   },
   "covers": {
     "digital": "./images/cover-1798257880777-u0h1.jpg",
-    "tarot": "./images/cover-1798258085110-ryd9.jpg",
-    "hidden": "./images/cover-1798258089511-8v12.jpg",
-    "ritual": "./images/cover-1798258095720-7398.jpg",
-    "charm": "./images/cover-1798258117105-1iqv.jpg"
+    "tarot": "./images/cover-1798258191016-x0ic.jpg",
+    "ritual": "./images/cover-1798258195839-irp2.jpg",
+    "charm": "./images/cover-1798258201663-s7e6.jpg",
+    "hidden": "./images/cover-1798258207184-8wb2.jpg",
+    "crystal": "./images/cover-1798258213059-mqi6.jpg",
+    "diy": "./images/cover-1798258216563-y547.jpg",
+    "consult": "./images/cover-1798258220706-rg72.jpg",
+    "gift": "./images/cover-1798258224502-wtxa.jpg"
   },
   "products": [
     {
