@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my4dtsvar471",
+      "menu": "hidden",
+      "sub": "✨  Phone Call Sessions ✨",
+      "name": "Deep-Dive Consultation (30 Min)",
+      "price": 69900,
+      "was": 0,
+      "stock": "",
+      "code": "Phcall",
+      "img": "./images/prod-1798287299763-10dp.jpg",
+      "desc": "✨  Phone Call Sessions ✨\nစာရိုက်စောင့်နေစရာမလိုဘဲ စိတ်ထဲရှုပ်ထွေးနေသမျှ ဆုံးဖြတ်ရခက်နေသမျှကို Phone Call မှတစ်ဆင့် တိုက်ရိုက်မေးမြန်းဆွေးနွေးနိုင်မယ့် သီးသန့် Session များ ဖြစ်ပါတယ်\n\nပြဿနာအရင်းအမြစ်ကို Tarot Reading + Psychological သုံးသပ်ချက်တွေနဲ့ ပေါင်းစပ်ပြီး ရှေ့ဆက်ရမယ့် လမ်းကြောင်းပါ အပြည့်အစုံ ဆွေးနွေးလိုသူများအတွက်\nBooking စည်းကမ်းချက်များ\nPayment Ready ဖြစ်မှသာ Booking တင်ပေးပါရန်။ (ငွေလွှဲပြေစာ အတည်ပြုပြီးမှ Comfirmed သတ်မှတ်ပေးပါမည်)\nဆွေးနွေးမှုအားလုံးကို လျှို့ဝှက်လုံခြုံစွာ ထိန်းသိမ်းပေးပါသည်။\nRefund မရှိပါ။ အရေးပေါ်ကိစ္စရှိပါက ကြိုတင်ညှိနှိုင်း၍ ရက်ရွှေ့ပြောင်းခြင်း သို့မဟုတ် အခြားဝန်ဆောင်မှုဖြင့် အစားထိုးနိုင်ပါသည်။\nငွေပေးချေမှု — KBZPay / WavePay  နှင့် Overseas Payment (Transaction Fee ရှိပါက Client ဘက်မှ ကျခံရပါမည်)\n\nယုံကြည်မှုနှင့် အားပေးမှုအတွက် ကျေးဇူးတင်ပါတယ် မင့်ဘဝလမ်းကြောင်းအတွက် ရှင်းလင်းပြတ်သားတဲ့ အမြင်တွေ ရရှိအောင် ကူညီလမ်းညွှန်ပေးခွင့်ရတဲ့အတွက် ဝမ်းမြောက်မိပါတယ် 💜",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": true,
+      "featured": true,
+      "best": true,
+      "isNew": false,
+      "offer": true,
+      "at": 1798287299686
+    },
+    {
       "id": "p_my4dq02r7ayz",
       "menu": "hidden",
       "sub": "✨  Phone Call Sessions ✨",
