@@ -488,7 +488,8 @@ window.SHOP_DATA = {
       "🏛️ သိုက်ဆက်၊ အစောင့်အရှောက်နှင့် ကွယ်လွန်သူ သတင်းစကား အထူးမီနူး 🏛️",
       "Ultimate Love Tarot Reading",
       "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤",
-      "✨  Phone Call Sessions ✨"
+      "✨  Phone Call Sessions ✨",
+      "✨ QUICK QUESTION READING ✨"
     ],
     "consult": [
       "♟️ လူယုံ၊ သစ္စာဖောက်မှုနှင့် စီးပွားရေးလုံခြုံမှု မဟာဗျူဟာ မီနူး",
