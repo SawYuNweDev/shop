@@ -98,8 +98,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my4anwtrw6m0",
-      "menu": "tarot",
-      "sub": "🔮 အနာဂတ် ဟောစာတမ်း အထူးမီနူး 🔮",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "🔮 အနာဂတ် ဟောစာတမ်း အထူးမီနူး 🔮",
       "price": 39900,
       "was": 69900,
