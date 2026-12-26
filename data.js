@@ -79,8 +79,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my4bf5kcjxe7",
-      "menu": "hidden",
-      "sub": "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤",
+      "menu": "consult",
+      "sub": "Private Consultation",
       "name": "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤",
       "price": 49900,
       "was": 69900,
