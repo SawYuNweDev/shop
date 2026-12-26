@@ -81,7 +81,7 @@ window.SHOP_DATA = {
       "id": "p_my4620e3jhl9",
       "menu": "consult",
       "sub": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
-      "name": "Sliver Package",
+      "name": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော Sliver Package",
       "price": 49900,
       "was": 0,
       "stock": "",
