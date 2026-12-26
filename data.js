@@ -62,7 +62,7 @@ window.SHOP_DATA = {
       "id": "p_my45rbwgov34",
       "menu": "consult",
       "sub": "Private Consultation",
-      "name": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
+      "name": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော (အနိမ့်ဆုံး)",
       "price": 29900,
       "was": 0,
       "stock": "",
