@@ -8,7 +8,17 @@ window.SHOP_DATA = {
     "bundleOff": 0,
     "intro": "သင့်ရည်ရွယ်ချက်ကို နေ့စဉ်သတိရစေမယ့် Spiritual Art၊ Crystal၊ Ritual Collection နဲ့ Private Guidance များ။"
   },
-  "covers": {},
+  "covers": {
+    "digital": "./images/cover-1798251781086-ojkz.jpg",
+    "hidden": "./images/cover-1798251784738-jjgm.jpg",
+    "tarot": "./images/cover-1798251787279-c9cy.jpg",
+    "ritual": "./images/cover-1798251789233-tk7e.jpg",
+    "charm": "./images/cover-1798251791689-cy5o.jpg",
+    "crystal": "./images/cover-1798251794050-u70p.jpg",
+    "diy": "./images/cover-1798251796604-3rca.jpg",
+    "consult": "./images/cover-1798251798960-hqjl.jpg",
+    "gift": "./images/cover-1798251802140-ghfp.jpg"
+  },
   "products": [
     {
       "id": "p_my3os7imr6u8",
