@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my4dq02r7ayz",
+      "menu": "hidden",
+      "sub": "✨  Phone Call Sessions ✨",
+      "name": "Special Call (20 Min)",
+      "price": 49900,
+      "was": 0,
+      "stock": "",
+      "code": "Phcall",
+      "img": "./images/prod-1798287122439-dvcs.jpg",
+      "desc": "✨  Phone Call Sessions ✨\nစာရိုက်စောင့်နေစရာမလိုဘဲ စိတ်ထဲရှုပ်ထွေးနေသမျှ ဆုံးဖြတ်ရခက်နေသမျှကို Phone Call မှတစ်ဆင့် တိုက်ရိုက်မေးမြန်းဆွေးနွေးနိုင်မယ့် သီးသန့် Session များ ဖြစ်ပါတယ်\n\nအချစ်ရေး အလုပ်အကိုင် ငွေကြေး မေးခွန်းများကို မိနစ် ၂၀ အတွင်း အချိန်မီသလောက် တိုက်ရိုက်မေးမြန်းလိုသူများအတွက်",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": true,
+      "featured": true,
+      "best": true,
+      "isNew": false,
+      "offer": true,
+      "at": 1798287122403
+    },
+    {
       "id": "p_my4dmvt9ouw8",
       "menu": "consult",
       "sub": "Private Consultation",
@@ -449,7 +468,8 @@ window.SHOP_DATA = {
       "သူတို့လုပ်ရပ်တွေရဲ့ နောက်ဆက်တွဲ",
       "🏛️ သိုက်ဆက်၊ အစောင့်အရှောက်နှင့် ကွယ်လွန်သူ သတင်းစကား အထူးမီနူး 🏛️",
       "Ultimate Love Tarot Reading",
-      "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤"
+      "🖤 အချစ်ရေးနှင့် ဆက်ဆံရေးဆိုင်ရာ Reading 🖤",
+      "✨  Phone Call Sessions ✨"
     ],
     "consult": [
       "♟️ လူယုံ၊ သစ္စာဖောက်မှုနှင့် စီးပွားရေးလုံခြုံမှု မဟာဗျူဟာ မီနူး",
