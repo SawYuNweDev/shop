@@ -364,8 +364,8 @@ window.SHOP_DATA = {
     },
     {
       "id": "p_my41wqgpydnd",
-      "menu": "tarot",
-      "sub": "Tarot & Astrology",
+      "menu": "consult",
+      "sub": "Education Tarot Consultation",
       "name": "ပညာရေးလမ်းကြောင်းနှင့် အောင်မြင်မှုအလားအလာ",
       "price": 29900,
       "was": 49900,
@@ -496,7 +496,8 @@ window.SHOP_DATA = {
       "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
       "🏡 အိမ်၊ ခြံ၊ မြေနှင့် ပိုင်ဆိုင်မှု အထူးမီနူး 🏡",
       "Future Guidance",
-      "Right Person & Marriage"
+      "Right Person & Marriage",
+      "Education Tarot Consultation"
     ],
     "tarot": [
       "Tarot & Astrology",
