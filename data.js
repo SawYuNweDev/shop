@@ -21,6 +21,25 @@ window.SHOP_DATA = {
   },
   "products": [
     {
+      "id": "p_my464fqk18qi",
+      "menu": "consult",
+      "sub": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
+      "name": "Golden Package",
+      "price": 69900,
+      "was": 0,
+      "stock": "",
+      "code": "OnebyOne-1003",
+      "img": "./images/prod-1798274359008-emnn.jpg",
+      "desc": "🥇 Gold Package (PPF Standard) — 69,900 MMK (30 မိနစ်)\n(ဘဝအလှည့်အပြောင်းကို အမှားကင်းကင်း ကျော်ဖြတ်ချင်သူများအတွက်)\n• အတိတ် / ပစ္စုပ္ပန် / အနာဂတ် (PPF Reading) အဟောကို လူတွေ့ နာရီဝက် ဆွေးနွေးပြီး ပြီးတာနဲ့ ပစ်ထားခဲ့တာမျိုး မဟုတ်ဘဲ (၇) ရက်တိတိ အပြည့်အဝ Support ဆက်ပေးသွားမယ့် အစီအစဉ်ပါ။\n• မရှင်းတာရှိရင် ဆက်မေးလို့ရမှာဖြစ်လို့ ကိုယ့်ဘေးမှာ Life Coach တစ်ယောက် အသင့်ရှိနေသလို ခံစားရမှာပါ။",
+      "link": "https://t.me/spiritualguidedby_sawyunwe",
+      "noMock": true,
+      "featured": true,
+      "best": true,
+      "isNew": true,
+      "offer": true,
+      "at": 1798274358956
+    },
+    {
       "id": "p_my4620e3jhl9",
       "menu": "consult",
       "sub": "ရန်ကုန် ကမာရွတ်မြို့နယ်တွင် လူချင်းတွေ့အဟော",
